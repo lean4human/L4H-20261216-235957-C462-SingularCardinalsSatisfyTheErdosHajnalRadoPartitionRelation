@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-235957-C462-SingularCardinalsSatisfyTheErdosHajnalRadoPartitionRelation",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "68168474a2ae80d10bb08dbac6bff1123d5e0d6dac642cef1832459b758d9819",
+      "source": {
+        "revision": "0807a1535e10f1a31cca8f84aa82c4c711cfe0b4",
+        "path": "README.md",
+        "sha256": "21a1e1a9d37092d47e1022660224f90381a2dcf938305a141abdc233abbbee32",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal",
+          "Richard Rado"
+        ],
+        "locator": "Erdős Problems #1220, opening question and the definition of countable-power inaccessibility in the following paragraph. Historical references are [ErHa71], p. 21, Problem 4, and [Ko25b], p. 3 as cited by the entry.",
+        "prior_credit": "Erdős and Hajnal’s 1971 Problem 4 explicitly credits Erdős, Hajnal, and Rado and poses the partition question for a specified cardinal. The general formulation here follows the transcription in T. F. Bloom’s Erdős Problems. The entry also cites Péter Komjáth’s 2025 survey. The Lean statement was checked against the pinned Formal Conjectures declaration."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\lambda$ be a singular cardinal such that both $\\lambda$ and its cofinality $\\operatorname{cf}(\\lambda)$ are $\\aleph_0$-inaccessible. Does $\\lambda \\to (\\lambda,\\aleph_1)^2$ hold for every such $\\lambda$?\n\nIn other words, let $X$ be any set of cardinality $\\lambda$. Given any coloring of the unordered two-element subsets of $X$ with colors $0$ and $1$, must there exist either a subset of cardinality $\\lambda$ whose pairs all have color $0$, or a subset of cardinality $\\aleph_1$ whose pairs all have color $1$?",
+          "title": "Erdős Problem 1220 on partition relations for singular cardinals",
+          "value": "This formalization fixes the cardinal-arithmetic hypotheses at the singular cardinal and at its cofinality. It gives a precise proposition for the asymmetric two-color partition question, with a separate homogeneous cardinality for each color."
+        },
+        "zh": {
+          "statement": "设 $\\lambda$ 为奇异基数，且 $\\lambda$ 及其共尾数 $\\operatorname{cf}(\\lambda)$ 都具有 $\\aleph_0$-不可达性。对每个这样的 $\\lambda$，分划关系 $\\lambda \\to (\\lambda,\\aleph_1)^2$ 都成立吗？\n\n也就是说，设 $X$ 是任意一个基数为 $\\lambda$ 的集合。用颜色 $0$ 和 $1$ 给 $X$ 的所有无序二元子集染色。是否总能找到一个基数为 $\\lambda$、所有二元子集均为颜色 $0$ 的子集，或一个基数为 $\\aleph_1$、所有二元子集均为颜色 $1$ 的子集？",
+          "title": "Erdős 第 1220 题：奇异基数的分划关系",
+          "value": "形式化明确了奇异基数及其共尾数各自满足的基数幂闭包条件，并为两种颜色分别指定所求齐次集的基数，使这项非对称分划问题成为可检验的命题。"
+        }
+      }
+    }
+  }
 }
